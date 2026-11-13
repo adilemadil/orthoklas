@@ -1,0 +1,39 @@
+{
+  "id": "./",
+  "name": "OrthoKlas: Saku Klasifikasi Ortopedi",
+  "short_name": "OrthoKlas",
+  "description": "206 klasifikasi ortopedi dalam satu pencarian cepat. Bisa dipakai offline.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef2f4",
+  "theme_color": "#0b6b78",
+  "categories": [
+    "medical",
+    "education",
+    "reference"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
