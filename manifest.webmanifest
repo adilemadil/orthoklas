@@ -2,7 +2,7 @@
   "id": "./",
   "name": "OrthoKlas: Saku Klasifikasi Ortopedi",
   "short_name": "OrthoKlas",
-  "description": "206 klasifikasi ortopedi dalam satu pencarian cepat. Bisa dipakai offline.",
+  "description": "206 klasifikasi ortopedi dengan wizard dan gambar skema, 13 kartu kasus IGD, panduan bidai & gips, template konsul SpOT, 14 kalkulator skor, kuis, dan kartu hafalan. Bisa dipakai offline.",
   "lang": "id",
   "dir": "ltr",
   "start_url": "./",
@@ -34,6 +34,52 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Kasus IGD ortopedi",
+      "short_name": "IGD",
+      "url": "./#/igd",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Konsul SpOT",
+      "short_name": "Konsul",
+      "url": "./#/igd/konsul",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Kalkulator skor",
+      "short_name": "Skor",
+      "url": "./#/skor",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Kuis klasifikasi",
+      "short_name": "Kuis",
+      "url": "./#/kuis",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }
