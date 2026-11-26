@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id" data-build="20261124.2300">
+<html lang="id" data-build="20261126.1533">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -427,6 +427,9 @@ tr.hit td{background:color-mix(in srgb,var(--bad) 10%,transparent)}
 .fbl{display:flex;justify-content:flex-end;margin-top:10px}
 .fbl .lnk{font-weight:500;font-size:12.5px;color:var(--muted)}
 .info .panel{scroll-margin-top:110px}
+.panel.support{border-color:color-mix(in srgb,#8a4b2a 35%,var(--line));background:color-mix(in srgb,#c58a4a 8%,var(--surface))}
+.btn.coffee{background:#8a4b2a;border-color:#8a4b2a;color:#fff}
+.btn.coffee:hover{filter:brightness(1.1)}
 .srcs details{border-top:1px solid var(--line);padding:9px 0}
 .srcs details:last-child{padding-bottom:0}
 .srcs summary{cursor:pointer;font:600 14.5px var(--font-body)}
@@ -3599,7 +3602,9 @@ const SCHEM = (() => {
   });
 
   /* ================= INFO ================= */
-  const APPV = "2.2", BUILD = document.documentElement.dataset.build || "dev";
+  const APPV = "2.2.1", BUILD = document.documentElement.dataset.build || "dev";
+  const SAWERIA = "https://saweria.co/adilemadil";
+  const ICON_COFFEE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>';
   const THEMES = [["system","Ikuti sistem"],["light","Terang"],["dark","Gelap"]];
   const FSIZES = [["n","Normal"],["l","Besar"],["xl","Ekstra"]];
   const FBTYPES = [["koreksi","Koreksi isi"],["fitur","Usul fitur"],["teknis","Masalah teknis"]];
@@ -3635,6 +3640,10 @@ const SCHEM = (() => {
         <p>${DATA.length} klasifikasi ortopedi (${Object.keys(WZ).length} dengan wizard penentu tipe dan ${Object.keys(SCHEM).length} dengan gambar skema), ${IGD.length} kartu kasus IGD ortopedi, ${BI.length} panduan bidai &amp; gips, template konsul SpOT lewat WhatsApp, ${SC.length} kalkulator skor dan aturan klinis, serta kuis dan kartu hafalan. Semua data tersimpan di perangkat ini dan tetap jalan tanpa sinyal.</p>
         <p class="hint">Pencarian mengenali istilah Indonesia/Inggris (mis. <b>leher femur</b> = collum femur) dan salah ketik ringan. Pintasan: <b>/</b> untuk mencari, <b>1–4</b> untuk menjawab kuis, <b>spasi</b> untuk membalik kartu hafalan.</p>
         <p class="hint">Versi ${APPV} · build ${esc(BUILD)}</p></div>
+      <div class="panel support"><h3>Dukung OrthoKlas</h3>
+        <p>OrthoKlas gratis dan tanpa iklan. Kalau aplikasi ini membantu pekerjaan Anda, dukung pengembangannya dengan mentraktir kopi lewat Saweria. Sukarela, berapa pun nilainya.</p>
+        <div class="card-actions"><a class="btn coffee" href="${SAWERIA}" target="_blank" rel="noopener">${ICON_COFFEE}Traktir kopi</a></div>
+        <p class="hint" style="margin-top:8px">Pembayaran lewat QRIS, e-wallet, atau transfer bank di halaman Saweria.</p></div>
       <div class="panel"><h3>Tampilan</h3>
         <div class="kq"><div><span class="flab">Tema</span><div class="seg" role="group" aria-label="Tema">${THEMES.map(([k,l])=>`<button data-th="${k}" aria-pressed="${th===k}">${l}</button>`).join("")}</div></div>
         <div><span class="flab">Ukuran teks</span><div class="seg" role="group" aria-label="Ukuran teks">${FSIZES.map(([k,l])=>`<button data-fs="${k}" aria-pressed="${fs===k}">${l}</button>`).join("")}</div></div></div></div>

@@ -1,7 +1,7 @@
 /* OrthoKlas service worker.
    Kalau isi index.html diperbarui: cukup unggah index.html baru, pengguna otomatis dapat versi terbaru saat online.
    Kalau ikon/manifest diganti: naikkan angka VERSION di bawah ini. */
-const VERSION = 'orthoklas-v5';
+const VERSION = 'orthoklas-v6';
 // Hanya hapus cache milik aplikasi ini (aplikasi lain di domain github.io yang sama tidak terganggu).
 const APP = VERSION.replace(/v\d+$/, '');
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
