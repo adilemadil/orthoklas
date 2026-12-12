@@ -1,10 +1,19 @@
 <!DOCTYPE html>
-<html lang="id" data-build="20261126.1533">
+<html lang="id" data-build="20261211.1700">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>OrthoKlas</title>
 <meta name="description" content="OrthoKlas: saku klasifikasi ortopedi. 206 klasifikasi dengan wizard penentu tipe dan gambar skema, 13 kartu kasus IGD, panduan bidai & gips, template konsul SpOT, 14 kalkulator skor, kuis, dan kartu hafalan. Bisa dipakai offline.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adilemadil.github.io/orthoklas/">
+<meta property="og:title" content="OrthoKlas · Saku klasifikasi ortopedi">
+<meta property="og:description" content="206 klasifikasi ortopedi dengan wizard dan skema, kartu IGD ortopedi, bidai &amp; gips, template konsul SpOT. Gratis, tanpa iklan, bisa offline.">
+<meta property="og:image" content="https://adilemadil.github.io/orthoklas/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#eef2f4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c1216" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
@@ -3602,7 +3611,7 @@ const SCHEM = (() => {
   });
 
   /* ================= INFO ================= */
-  const APPV = "2.2.1", BUILD = document.documentElement.dataset.build || "dev";
+  const APPV = "2.2.2", BUILD = document.documentElement.dataset.build || "dev";
   const SAWERIA = "https://saweria.co/adilemadil";
   const ICON_COFFEE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>';
   const THEMES = [["system","Ikuti sistem"],["light","Terang"],["dark","Gelap"]];
@@ -3637,7 +3646,7 @@ const SCHEM = (() => {
     const nNotes = DATA.filter(SPECIAL.note).length;
     $("#v-info").innerHTML = `<div class="info">
       <div class="panel"><h2>OrthoKlas ${APPV}</h2>
-        <p>${DATA.length} klasifikasi ortopedi (${Object.keys(WZ).length} dengan wizard penentu tipe dan ${Object.keys(SCHEM).length} dengan gambar skema), ${IGD.length} kartu kasus IGD ortopedi, ${BI.length} panduan bidai &amp; gips, template konsul SpOT lewat WhatsApp, ${SC.length} kalkulator skor dan aturan klinis, serta kuis dan kartu hafalan. Semua data tersimpan di perangkat ini dan tetap jalan tanpa sinyal.</p>
+        <p>${DATA.length} klasifikasi ortopedi (${Object.keys(WZ).length} dengan wizard penentu tipe dan ${Object.keys(SCHEM).length} dengan gambar skema), ${IGD.length} kartu kasus IGD ortopedi, ${BI.length} panduan bidai &amp; gips, template konsul SpOT lewat WhatsApp, ${SC.length} kalkulator skor dan aturan klinis, serta kuis dan kartu hafalan. Semua data tersimpan di perangkat ini dan tetap jalan tanpa sinyal. Jumlah kunjungan dihitung anonim tanpa cookie lewat GoatCounter.</p>
         <p class="hint">Pencarian mengenali istilah Indonesia/Inggris (mis. <b>leher femur</b> = collum femur) dan salah ketik ringan. Pintasan: <b>/</b> untuk mencari, <b>1–4</b> untuk menjawab kuis, <b>spasi</b> untuk membalik kartu hafalan.</p>
         <p class="hint">Versi ${APPV} · build ${esc(BUILD)}</p></div>
       <div class="panel support"><h3>Dukung OrthoKlas</h3>
@@ -3787,5 +3796,7 @@ const SCHEM = (() => {
   }
 })();
 </script>
+<!-- Penghitung kunjungan anonim tanpa cookie (goatcounter.com) -->
+<script data-goatcounter="https://adilemadil.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
